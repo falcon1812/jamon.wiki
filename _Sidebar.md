@@ -1,1 +1,1 @@
-* [Documentacion / documentation](https://github.com/falcon1812/jamon/wiki/Documentation)
+* [Easy crap](https://github.com/falcon1812/jamon/wiki/Documentation)
