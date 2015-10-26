@@ -14,7 +14,7 @@ Para eliminar colocamos el elemento de `delete='id_a_eliminar'` el deberia hacer
 
 * Edicion
 
-Jamon tiene tres funciones para la edicion pero si no usas ninguna herramienta de terceros solo vas a necesitar una, `thisupdate` en el caso de que quieras convertir los `<p>, <span>, <td>` o cualquier otro elemento usa la funcion getupdate()`
+Jamon tiene tres funciones para la edicion pero si no usas ninguna herramienta de terceros solo vas a necesitar una, `thisupdate` en el caso de que quieras convertir los `<p>, <span>, <td>` o cualquier otro elemento usa la funcion `getupdate()`
 
 ### English
 
