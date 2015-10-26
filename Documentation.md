@@ -1,7 +1,7 @@
 ### Espaniol
 
 ***
-##### Creacion de formularios
+##### Creacion de Crud's, porque todos sabemos que esto lo piden mucho
 Jamonjs utiliza sus propias etiquetas dentro del codigo html, para la creacion de formularios ya viene con su propio manejador de datos.
 
 * Formulario de creacion
