@@ -1,7 +1,7 @@
 ### Espaniol
 :copyright: 2015 por Christian Falcon
 Hecho con trabajo duro y ♡.
-Licensia MIT
+Licencia MIT
 
 ### English
 
